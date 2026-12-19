@@ -1,0 +1,16 @@
+Package: com.thakkarneil70-maker.comickeyboard
+Version: 1.0.1
+Architecture: iphoneos-arm
+Maintainer: Neil <thakkarneil70-maker@users.noreply.github.com>
+Installed-Size: 76
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 8.0)
+Filename: debs/com.thakkarneil70-maker.comickeyboard_1.0.1_iphoneos-arm.deb
+Size: 6288
+MD5sum: 518f5e307d75eb7cab95cd9861f89892
+SHA1: 3d4110030a9673946f8c12e9e324cd5b111e791c
+SHA256: e56d4987508c6e45354aa6df9f648f8a2bf453b42e61e9b21fb828b76493f34f
+Section: Tweaks
+Description: A black-and-white comic-panel theme for the iOS 9 system keyboard.
+Author: Neil
+Name: Comic Keyboard
+
