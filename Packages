@@ -4,7 +4,7 @@ Architecture: iphoneos-arm
 Maintainer: Neil <thakkarneil70-maker@users.noreply.github.com>
 Installed-Size: 76
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 8.0)
-Filename: debs/com.thakkarneil70-maker.comickeyboard_1.0.1_iphoneos-arm.deb
+Filename: ./com.thakkarneil70-maker.comickeyboard_1.0.1_iphoneos-arm.deb
 Size: 6288
 MD5sum: 518f5e307d75eb7cab95cd9861f89892
 SHA1: 3d4110030a9673946f8c12e9e324cd5b111e791c
