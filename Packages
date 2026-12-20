@@ -16,3 +16,21 @@ Description: Dark space theme for the iOS 9 keyboard: navy and purple glow, star
 Author: Neil
 Name: Cosmic Keyboard
 
+Package: com.thakkarneil70-maker.cosmickeyboard
+Version: 2.1.0
+Architecture: iphoneos-arm
+Maintainer: Neil <thakkarneil70-maker@users.noreply.github.com>
+Installed-Size: 76
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 8.0)
+Conflicts: com.thakkarneil70-maker.comickeyboard
+Replaces: com.thakkarneil70-maker.comickeyboard
+Filename: ./com.thakkarneil70-maker.cosmickeyboard_2.1.0_iphoneos-arm.deb
+Size: 8788
+MD5sum: f3e1a773f1ec506c4674a47f7f8802aa
+SHA1: fae9d17ae8a416bc1c4cac3ea60d8de5e80a19e8
+SHA256: e6cc7c323a9fd8e26d75926900487cc07b08c92b7c4c717300c9db84acb86dc9
+Section: Tweaks
+Description: Dark space theme for the iOS 9 keyboard: navy and purple glow, star dots, glowing keys.
+Author: Neil
+Name: Cosmic Keyboard
+
