@@ -1,16 +1,18 @@
-Package: com.thakkarneil70-maker.comickeyboard
-Version: 1.0.1
+Package: com.thakkarneil70-maker.cosmickeyboard
+Version: 2.0.0
 Architecture: iphoneos-arm
 Maintainer: Neil <thakkarneil70-maker@users.noreply.github.com>
 Installed-Size: 76
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 8.0)
-Filename: ./com.thakkarneil70-maker.comickeyboard_1.0.1_iphoneos-arm.deb
-Size: 6288
-MD5sum: 518f5e307d75eb7cab95cd9861f89892
-SHA1: 3d4110030a9673946f8c12e9e324cd5b111e791c
-SHA256: e56d4987508c6e45354aa6df9f648f8a2bf453b42e61e9b21fb828b76493f34f
+Conflicts: com.thakkarneil70-maker.comickeyboard
+Replaces: com.thakkarneil70-maker.comickeyboard
+Filename: ./com.thakkarneil70-maker.cosmickeyboard_2.0.0_iphoneos-arm.deb
+Size: 6276
+MD5sum: 7b673a29957e73448e76620dc46b582a
+SHA1: 02ff5c13c47f004d9ffdf8fbb4bec186bd9d57d3
+SHA256: 51e5bb48a68d8c5dc31ca1f5d1714ad59b9b14cba617226a65f5aa6f56e73d73
 Section: Tweaks
-Description: A black-and-white comic-panel theme for the iOS 9 system keyboard.
+Description: Dark space theme for the iOS 9 keyboard: navy and purple glow, star dots, glowing keys.
 Author: Neil
-Name: Comic Keyboard
+Name: Cosmic Keyboard
 
